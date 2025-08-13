@@ -25,7 +25,11 @@
               }
             ],
             "styles": [
+              "./node_modules/@fortawesome/fontawesome-free/css/all.min.css",
               "src/styles.css"
+            ],
+            "scripts": [
+              "./src/app/components/navbar/button/button.js"
             ]
           },
           "configurations": {
